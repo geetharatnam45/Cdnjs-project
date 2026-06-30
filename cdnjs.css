@@ -1,0 +1,343 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+   font-family:"Ubuntu", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+#nav-bar{
+    /* border: 2px solid; */
+    height: 80px;
+    background-color:#252626;
+    top: 200px;
+}
+#sub-nav{
+    /* border: 2px solid green; */
+    height: inherit;
+    width: 100%;
+}
+#left-nav{
+    /* border:2px solid peru ; */
+    width: 400px;
+    height: 80px;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+} 
+#left-nav img{
+    height: 36px;
+    margin-left: 20px;
+}
+#left-nav svg{
+    height: 1.3em;
+    fill: #ebebeb;
+    margin-left: 30px;
+}
+#right-nav{
+    /* border:2px solid blueviolet; */
+    width: 600px;
+    height: 80px;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    margin-left: 900px;
+    bottom: 650px;
+    cursor: pointer;
+} 
+#right-nav li{
+      color: #ebebeb;
+      font-size: 20px;
+      margin: 4px 5px;
+      font-weight: 400;
+      font-display: swap;
+}
+#right-nav li b{
+    color: #2ecc71;
+    height: 10px;
+    width: 10px;
+}
+#section1{
+   height: 90%;
+   position: absolute;
+   width: 100%;
+   background-color:#454649;
+   background-image: url(https://cdnjs.com/_/6da6dfe9adcee0de10efcad20d5b33d7.svg);
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-position: top;
+}
+#section1 svg{
+    height: 100%;
+    position: absolute;
+}
+#section1 h1{
+    position: absolute;
+    bottom: 450px;
+    left: 310px;
+    font-size: 48px;
+    font-weight: 400;
+    letter-spacing: .41px;
+    color: #ebebeb;
+}
+#section1 h2{
+    font-size: 25px;
+    font-weight: 400;
+    color: #ebebeb;
+    position: absolute;
+    bottom: 350px;
+    left: 310px;
+}
+#section1 h3{
+    font-size: 25px;
+    font-weight: 400;
+    color: #ebebeb;
+    position: absolute;
+    bottom: 300px;
+    left: 310px;
+}
+#section1 form input{
+    position: absolute;
+    top: 410px;
+    left: 310px;
+    width: 900px;
+    padding: 15px;
+    border-radius: 4.5px;
+    border: none;
+    font-size: 18px;
+    color: #454647;
+    height: 48px;
+    background-color: #ebebeb;
+    text-align: left;
+}
+#section1 button svg{
+    height: 24px;
+    left: auto;
+    position: static;
+    width: 24px;
+    transform: none;
+    justify-content: right;
+    position: absolute;
+    top: 420px;
+    left: 1170px;
+    cursor: pointer;
+    color: #454649;
+}
+
+#section1 .banner{
+    align-items: center;
+    background: #d9643a;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px 232px 20px 32px;
+    width: 100%;
+    z-index: 1;
+    position: absolute;
+    bottom: 1px;
+}
+#section1 .banner p{
+     font-size: 16px;
+     font-weight: 400;
+     line-height: 1.1;
+     color: #141515;
+}
+footer{
+    /* border: 2px solid blue; */
+    height: 130vh;
+    background: #242525;
+}
+.logo img{
+    position: absolute;
+    top: 770px;
+    width: 200px;
+    margin-left:30px ;
+}
+
+.copy .span1{
+    position: absolute; 
+    top: 49px;
+    font-size: 17px;
+    color: #454649;
+    right: 353px;
+    padding: 0px 0px 16px 0px;
+    color: #fff;
+}  
+.copy .span2{
+    position: absolute; 
+    top: 50px;
+    font-size: 15px;
+    color: #454649;
+    right: 320px;
+    padding: 0px 0px 16px 0px;
+    color: #fff;
+}  
+.copy .span3{
+    position: absolute; 
+    top: 48px;
+    font-size: 17px;
+    color: #454649;
+    right: 270px;
+    padding: 0px 0px 16px 0px;
+    color: #fff;
+}  
+.copy .span4{
+    position: absolute; 
+    top: 48px;
+    font-size: 17px;
+    color: #454649;
+    right: 260px;
+    padding: 0px 0px 16px 0px;
+    color: #fff;
+}  
+.copy svg{
+    height: 1.3rem; 
+    position:absolute;
+    top: 50px;
+    right:230px;
+    fill: #fff;
+}
+.copy .icon{
+    height: 1.3rem;
+    position:absolute;
+    top:50px;
+    right: 190px;
+    fill: #fff;
+}
+dl .title{
+    position: absolute;
+    top: 770px;
+    left: 400px;
+    color: #a6a6a6;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+dl dd{
+    position: absolute;
+    top: 800px;
+    left: 400px;
+    color: #ebebeb;
+}
+dl .dd1{
+    position: absolute;
+    top: 830px;
+    left: 400px;
+    color: #ebebeb;
+}
+dl .dd2{
+    position: absolute;
+    top: 880px;
+    left: 400px;
+    color: #ebebeb;
+}
+dl .dd3{
+    position: absolute;
+    top: 910px;
+    left: 400px;
+    color: #ebebeb;
+}
+dl .dd4{
+    position: absolute;
+    top: 940px;
+    left: 400px;
+    color: #ebebeb;
+}
+dl .dd5{
+    position: absolute;
+    top: 970px;
+    left: 400px;
+    color: #ebebeb;
+}
+dl .title2{
+    position: absolute;
+    top: 770px;
+    left: 700px;
+    color: #a6a6a6;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+dl .dd6{
+    position: absolute;
+    top: 800px;
+    left: 699px;
+    color: #ebebeb;
+}
+dl .dd7{
+    position: absolute;
+    top: 830px;
+    left: 699px;
+    color: #ebebeb;
+}
+dl .title3{
+    position: absolute;
+    top: 880px;
+    left: 700px;
+    color: #a6a6a6;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+dl .dd8{
+    position: absolute;
+    top: 910px;
+    left: 699px;
+    color: #ebebeb;
+}
+dl .dd9{
+    position: absolute;
+    top: 940px;
+    left: 699px;
+    color: #ebebeb;
+}
+dl .title4{
+    position: absolute;
+    top: 770px;
+    left: 1000px;
+    color: #a6a6a6;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+dl .dd10{
+    position: absolute;
+    top: 800px;
+    left: 1000px;
+    color: #ebebeb;
+}
+dl .dd11{
+    position: absolute;
+    top: 830px;
+    left: 1000px;
+    color: #ebebeb;
+}
+dl .dd12{
+    position: absolute;
+    top: 860px;
+    left: 1000px;
+    color: #ebebeb;
+}
+dl .dd13{
+    position: absolute;
+    top: 890px;
+    left: 1000px;
+    color: #ebebeb;
+}
+dl .dd14{
+    position: absolute;
+    top: 920px;
+    left: 1000px;
+    color: #ebebeb;
+}
+dl .dd15{
+    position: absolute;
+    top: 950px;
+    left: 1000px;
+    color: #ebebeb;
+}
+footer:hover{
+    cursor: pointer;
+    color: #d9643a;
+}
+
+
